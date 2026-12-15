@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ee">
-<meta name="description" content="Blueligh의 콘텐츠 모음. Race Battle, 게임 제작 학습 자료, Path of Exile 중독 SRS·PRAW·Maxroll 가이드를 주제별로 모았습니다.">
+<meta name="description" content="Blueligh의 콘텐츠 모음. Race Battle과 비행 루트 슈터, 게임 제작 학습 자료, Path of Exile 중독 SRS·PRAW·Maxroll 가이드를 주제별로 모았습니다.">
 <title>Blueligh · 콘텐츠 모음</title>
 <style>
 :root{color-scheme:light;--paper:#f5f4ee;--ink:#202b27;--muted:#657069;--line:#d6dad0;--green:#245c42;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
@@ -30,6 +30,10 @@ html{scroll-padding-top:28px}.category-nav{display:flex;flex-wrap:wrap;gap:10px}
 .wide-projects{grid-template-columns:1fr}.wide-projects .project{display:grid;grid-template-columns:minmax(240px,.7fr) minmax(0,1fr)}.wide-projects .race-cover,.wide-projects .library-cover{height:100%;min-height:290px}.wide-projects .track{top:95px}.wide-projects .runner.one{top:82px}.wide-projects .runner.two{top:105px}.wide-projects .runner.three{top:115px}
 @media(max-width:950px){.poe-projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.category{margin-top:34px}.category-heading{align-items:start;gap:10px}.category-heading h2{font-size:24px}.category-heading p:not(.eyebrow){max-width:245px}.category-count{font-size:10px}.category-nav{gap:7px}.category-nav a{font-size:12px;padding:9px 13px;gap:10px}.poe-projects{grid-template-columns:1fr}.poe-projects .description{min-height:0}.wide-projects .project{display:block}.wide-projects .race-cover,.wide-projects .library-cover{height:145px;min-height:0}.wide-projects .track{top:34px}.wide-projects .runner.one{top:29px}.wide-projects .runner.two{top:44px}.wide-projects .runner.three{top:56px}.project h3{font-size:25px}.guide h3{font-size:23px}}
+.airplane{background:#e8f0f2}.airplane-cover{position:relative;display:grid;place-items:center;isolation:isolate;background:linear-gradient(180deg,#0a31434d 55%,#051c30e6),url("./airplane/assets/Harbor-qaORJ3Tf.webp") center/cover #13405b}
+.airplane-cover img{width:clamp(106px,15vw,172px);height:auto;image-rendering:pixelated;transform:rotate(34deg);filter:drop-shadow(4px 9px 3px #031b2aaa)}
+.airplane-cover .cover-label{color:#e1f6ff}
+@media(max-width:720px){.airplane-cover{height:145px}.airplane-cover img{width:106px;margin-bottom:15px}}
 </style>
 </head>
 <body>
@@ -42,8 +46,8 @@ html{scroll-padding-top:28px}.category-nav{display:flex;flex-wrap:wrap;gap:10px}
 <div><p class="eyebrow">PROJECTS &amp; FIELD NOTES</p><h1 id="page-title">만들고, 배우고,<br><em>다시 찾아보는 곳.</em></h1></div>
 <p class="intro-note">직접 만든 게임과 공부하며 정리한 자료들.<br>필요한 콘텐츠를 골라 바로 이동하세요.</p>
 </section>
-<div class="directory-head"><p>전체 콘텐츠 <span>/ 05</span></p><span>주제별로 모아보기</span></div>
-<nav class="category-nav" aria-label="콘텐츠 주제 바로가기"><a href="#poe">PoE 가이드 <span>03</span></a><a href="#games">게임 <span>01</span></a><a href="#learning">제작 학습자료 <span>01</span></a></nav>
+<div class="directory-head"><p>전체 콘텐츠 <span>/ 06</span></p><span>주제별로 모아보기</span></div>
+<nav class="category-nav" aria-label="콘텐츠 주제 바로가기"><a href="#poe">PoE 가이드 <span>03</span></a><a href="#games">게임 <span>02</span></a><a href="#learning">제작 학습자료 <span>01</span></a></nav>
 <!-- When publishing a new project, add its stable entry link to the matching section below. -->
 <section class="category" id="poe" aria-labelledby="poe-title">
 <header class="category-heading"><div><p class="eyebrow">01 / PATH OF EXILE</p><h2 id="poe-title">PoE 가이드</h2><p>빌드별 성장 경로와 장비·스킬 세팅을 모았습니다.</p></div><span class="category-count">가이드 3개</span></header>
@@ -62,13 +66,19 @@ html{scroll-padding-top:28px}.category-nav{display:flex;flex-wrap:wrap;gap:10px}
 <a class="action" href="./maxroll-poison-praw/"><span>Maxroll 성장 가이드 읽기</span><span class="arrow" aria-hidden="true">↗</span></a></div></article>
 </div></section>
 <section class="category" id="games" aria-labelledby="games-title">
-<header class="category-heading"><div><p class="eyebrow">02 / GAMES</p><h2 id="games-title">게임</h2><p>직접 만들고 있는 게임을 플레이해 보세요.</p></div><span class="category-count">게임 1개</span></header>
+<header class="category-heading"><div><p class="eyebrow">02 / GAMES</p><h2 id="games-title">게임</h2><p>직접 만들고 있는 게임을 플레이해 보세요.</p></div><span class="category-count">게임 2개</span></header>
 <div class="projects wide-projects"><article class="project race">
 <div class="race-cover" aria-hidden="true"><div class="track"></div><i class="runner one"></i><i class="runner two"></i><i class="runner three"></i><span class="cover-label">RUN / OVERTAKE / BATTLE</span></div>
 <div class="project-body"><div class="project-header"><p class="tag">PLAY / 웹 게임</p><span class="number">01</span></div>
 <h3>Race Battle</h3><p class="description">달리고, 추월하고, 공격하는 멀티플레이 레이스.<br>브라우저에서 테스트 버전을 플레이하세요.</p>
 <a class="action" href="./race-battle/"><span>게임으로 이동</span><span class="arrow" aria-hidden="true">↗</span></a>
-<p class="description server-note">멀티플레이는 게임 서버가 실행 중일 때 접속할 수 있습니다.</p></div></article></div></section>
+<p class="description server-note">멀티플레이는 게임 서버가 실행 중일 때 접속할 수 있습니다.</p></div></article>
+<article class="project airplane">
+<div class="airplane-cover" aria-hidden="true"><img src="./airplane/assets/Fighter-Dv2jGXEq.png" width="64" height="60" loading="lazy" alt=""><span class="cover-label">FLY / INTERCEPT / ESCAPE</span></div>
+<div class="project-body"><div class="project-header"><p class="tag">PLAY / 웹 게임</p><span class="number">02</span></div>
+<h3>비행 루트 슈터</h3><p class="description">기체에 장비를 갖추고 정찰기 두 대를 요격하세요.<br>호위기의 추격을 피해 남쪽 탈출 지점까지 비행하세요.</p>
+<a class="action" href="./airplane/"><span>비행 테스트 시작</span><span class="arrow" aria-hidden="true">↗</span></a>
+<p class="description server-note">PC Chrome 권장 · A/D로 선회 · 새로고침하면 진행 상황이 초기화됩니다.</p></div></article></div></section>
 <section class="category" id="learning" aria-labelledby="learning-title">
 <header class="category-heading"><div><p class="eyebrow">03 / CREATION &amp; LEARNING</p><h2 id="learning-title">제작 학습자료</h2><p>게임 기획부터 개발까지, 만드는 과정을 배웁니다.</p></div><span class="category-count">자료 모음 1개</span></header>
 <div class="projects wide-projects"><article class="project">
