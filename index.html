@@ -34,6 +34,7 @@ html{scroll-padding-top:28px}.category-nav{display:flex;flex-wrap:wrap;gap:10px}
 .airplane-cover img{width:clamp(106px,15vw,172px);height:auto;image-rendering:pixelated;transform:rotate(34deg);filter:drop-shadow(4px 9px 3px #031b2aaa)}
 .airplane-cover .cover-label{color:#e1f6ff}
 @media(max-width:720px){.airplane-cover{height:145px}.airplane-cover img{width:106px;margin-bottom:15px}}
+.poe-projects.current-guides{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-archive{margin-top:18px;border:1px solid var(--line);border-radius:13px;background:#fafaf5}.guide-archive summary{cursor:pointer;padding:13px 17px;color:var(--green);font-weight:750}.archive-count,.guide-version{font-size:12px;color:var(--muted);font-weight:600;margin-left:8px;white-space:nowrap}.guide-archive .poe-projects{padding:0 15px 15px}.guide-archive summary:focus-visible{outline:3px solid #b15c2d;outline-offset:2px;border-radius:9px}@media(max-width:720px){.poe-projects.current-guides{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -51,6 +52,17 @@ html{scroll-padding-top:28px}.category-nav{display:flex;flex-wrap:wrap;gap:10px}
 <!-- When publishing a new project, add its stable entry link to the matching section below. -->
 <section class="category" id="poe" aria-labelledby="poe-title">
 <header class="category-heading"><div><p class="eyebrow">01 / PATH OF EXILE</p><h2 id="poe-title">PoE 가이드</h2><p>빌드별 성장 경로와 장비·스킬 세팅을 모았습니다.</p></div><span class="category-count">가이드 4개</span></header>
+<div class="projects poe-projects current-guides">
+<article class="project guide"><div class="project-body">
+<div class="project-header"><p class="tag">GUIDE / PATH OF EXILE 2</p><span class="guide-icon" aria-hidden="true">W</span></div>
+<h3>스피릿 워커 반려수 군단</h3><p class="description">석궁 육성부터 은빛주먹 길들이기, 초기 맵과 카오스 면역까지.<br>Maxroll 플래너를 참고한 POE2 1.0 성장 기록.</p>
+<a class="action" href="./poe2-spirit-walker/"><span>스피릿 워커 가이드 읽기</span><span class="arrow" aria-hidden="true">↗</span></a></div></article>
+<article class="project guide"><div class="project-body">
+<div class="project-header"><p class="tag">GUIDE / MAXROLL PRAW</p><span class="guide-icon" aria-hidden="true">M</span></div>
+<h3>Maxroll PRAW 단계별 성장 <span class="guide-version">3.30 반영</span></h3><p class="description">면죄 육성부터 원거리 무기 기동 전환, 초기·중기·후기까지.<br>단계별 장비·젬 교체 이유와 14단계 패시브 지도를 확인하세요.</p>
+<a class="action" href="./maxroll-poison-praw/"><span>Maxroll 성장 가이드 읽기</span><span class="arrow" aria-hidden="true">↗</span></a></div></article>
+</div>
+<details class="guide-archive" id="poe-329"><summary><span>PoE1 3.29 가이드 보관함</span><span class="archive-count">2개</span></summary>
 <div class="projects poe-projects">
 <article class="project guide"><div class="project-body">
 <div class="project-header"><p class="tag">GUIDE / PATH OF EXILE</p><span class="guide-icon" aria-hidden="true">S</span></div>
@@ -60,15 +72,7 @@ html{scroll-padding-top:28px}.category-nav{display:flex;flex-wrap:wrap;gap:10px}
 <div class="project-header"><p class="tag">GUIDE / PATH OF EXILE</p><span class="guide-icon" aria-hidden="true">P</span></div>
 <h3>중독 PRAW 네크로맨서</h3><p class="description">SRS에서 원거리 무기 기동으로 넘어가는 성장 경로.<br>전환 조건, 패시브와 우버 파밍 준비를 정리했습니다.</p>
 <a class="action" href="./poison-praw/"><span>PRAW 가이드 읽기</span><span class="arrow" aria-hidden="true">↗</span></a></div></article>
-<article class="project guide"><div class="project-body">
-<div class="project-header"><p class="tag">GUIDE / MAXROLL PRAW</p><span class="guide-icon" aria-hidden="true">M</span></div>
-<h3>Maxroll PRAW 단계별 성장</h3><p class="description">면죄 육성부터 원거리 무기 기동 전환, 초기·중기·후기까지.<br>단계별 장비·젬 교체 이유와 14단계 패시브 지도를 확인하세요.</p>
-<a class="action" href="./maxroll-poison-praw/"><span>Maxroll 성장 가이드 읽기</span><span class="arrow" aria-hidden="true">↗</span></a></div></article>
-<article class="project guide"><div class="project-body">
-<div class="project-header"><p class="tag">GUIDE / PATH OF EXILE 2</p><span class="guide-icon" aria-hidden="true">W</span></div>
-<h3>스피릿 워커 반려수 군단</h3><p class="description">석궁 육성부터 은빛주먹 길들이기, 초기 맵과 카오스 면역까지.<br>Maxroll 플래너를 참고한 POE2 1.0 성장 기록.</p>
-<a class="action" href="./poe2-spirit-walker/"><span>스피릿 워커 가이드 읽기</span><span class="arrow" aria-hidden="true">↗</span></a></div></article>
-</div></section>
+</div></details></section>
 <section class="category" id="games" aria-labelledby="games-title">
 <header class="category-heading"><div><p class="eyebrow">02 / GAMES</p><h2 id="games-title">게임</h2><p>직접 만들고 있는 게임을 플레이해 보세요.</p></div><span class="category-count">게임 2개</span></header>
 <div class="projects wide-projects"><article class="project race">
