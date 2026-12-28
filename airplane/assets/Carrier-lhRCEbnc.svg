@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1040" viewBox="-400 -260 800 520">
+ <defs>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#96b7bd"/><stop offset=".12" stop-color="#466477"/><stop offset=".47" stop-color="#14263b"/><stop offset=".83" stop-color="#334959"/><stop offset="1" stop-color="#0d1425"/></linearGradient>
+  <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#ffea96"/><stop offset=".27" stop-color="#e99432"/><stop offset=".6" stop-color="#86431e"/><stop offset="1" stop-color="#f1ac50"/></linearGradient>
+  <radialGradient id="dome" cx=".38" cy=".3" r=".69"><stop stop-color="#d6faff"/><stop offset=".17" stop-color="#6cf6fa"/><stop offset=".52" stop-color="#16798c"/><stop offset=".87" stop-color="#092435"/><stop offset="1" stop-color="#5daaca"/></radialGradient>
+  <pattern id="ribs" width="14" height="9" patternUnits="userSpaceOnUse"><path fill="#0b1929" d="M0 0h14v9H0z"/><path stroke="#698592" stroke-width="3" d="M0 2h13"/></pattern>
+  <pattern id="bolts" width="24" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="3" fill="#0c1523"/><circle cx="7" cy="7" r="1.8" fill="#e8b969"/></pattern>
+  <g id="fan">
+   <circle r="53" fill="#0b1322" stroke="#07111a" stroke-width="7"/>
+   <circle r="50" fill="url(#metal)" stroke="url(#brass)" stroke-width="5"/>
+   <circle r="39" fill="#07101e" stroke="#425469" stroke-width="4"/>
+   <circle r="25" fill="none" stroke="#768f97" stroke-width="22" stroke-dasharray="9.8 9.835"/>
+   <circle r="15" fill="url(#brass)" stroke="#171724" stroke-width="4"/>
+   <circle r="7" fill="url(#dome)"/>
+  </g>
+  <g id="wing" stroke="#091827" stroke-linejoin="round" stroke-width="5">
+   <path d="M-12-238L-94-250Q-264-228-363-100L-392-41V46L-329 145L-229 205L-88 244L-28 222Z" fill="url(#metal)"/>
+   <path d="M-44-225L-137-224L-234-187L-309-130L-338-80L-204-98L-132-152L-44-145Z" fill="url(#metal)"/>
+   <path d="M-75-211L-152-202L-237-166L-249-145L-113-172L-70-191Z" fill="url(#ribs)"/>
+   <path d="M-57-230L-128-229L-238-187L-310-129M-66 225L-171 212L-263 171L-319 125" fill="none" stroke="url(#brass)" stroke-width="6"/>
+   <path d="M-37-120L-137-137L-208-85L-325-80L-360-29L-331 75L-200 121L-127 175L-38 138Z" fill="url(#metal)"/>
+   <path d="M-50-75H-139L-208-41H-364V39H-252L-151 79H-44Z" fill="url(#ribs)"/>
+   <path d="M-382 0H-258L-166 52H-72M-382-16H-239L-140-50H-44" stroke="url(#brass)" stroke-width="9" fill="none"/>
+   <path fill="url(#metal)" d="M-324 76L-258 55L-105 114L-34 181L-117 227L-205 186L-262 163Z"/>
+   <path d="M-243 109L-168 155L-83 175M-265-114L-190-137L-134-166" stroke="#ffb855" stroke-width="5" stroke-dasharray="9 6" fill="none"/>
+   <use xlink:href="#fan" transform="translate(-247 -59) scale(1.16)"/>
+   <use xlink:href="#fan" transform="translate(-243 75) scale(.91)"/>
+   <path d="M-142-120H-86L-46-60V120L-98 165L-150 91Z" fill="url(#metal)"/>
+   <rect x="-132" y="-86" width="45" height="162" rx="10" fill="url(#ribs)"/>
+   <path d="M-122-72V63M-107-72V63" stroke="#ffab43" stroke-width="4" stroke-dasharray="5 9"/>
+   <path fill="url(#bolts)" stroke="none" d="M-181-104H-151V95H-181Z"/>
+  </g>
+ </defs>
+ <ellipse rx="396" ry="256" fill="#0a1526" stroke="#99602e" stroke-width="7"/>
+ <ellipse rx="383" ry="246" fill="url(#ribs)" stroke="#c29a69" stroke-width="3"/>
+ <use xlink:href="#wing"/><use xlink:href="#wing" transform="scale(-1 1)"/>
+ <g stroke="#091322" stroke-width="6">
+  <path d="M-63-209H63L86-74L66 115L39 233H-39L-66 115L-86-74Z" fill="url(#metal)"/>
+  <path d="M-39-208H39V-43H-39Z" fill="url(#ribs)"/>
+  <path d="M-52-224V-116L-80-52V41L-33 131V222M52-224V-116L80-52V41L33 131V222" stroke="url(#brass)" fill="none" stroke-width="9"/>
+  <circle r="88" fill="url(#brass)"/><circle r="75" fill="url(#metal)"/>
+  <circle r="63" stroke="#ffde90" fill="none" stroke-width="5" stroke-dasharray="5 10"/>
+  <path d="M0-104L52-6L0 104L-52-6Z" fill="url(#brass)"/>
+  <path d="M0-72L36-5L0 69L-36-5Z" fill="url(#dome)"/>
+  <path d="M-16 136H16L11 219H-11Z" fill="url(#ribs)"/>
+ </g>
+</svg>
